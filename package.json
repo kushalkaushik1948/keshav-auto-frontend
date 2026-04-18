@@ -1,0 +1,22 @@
+{
+  "name": "keshav-auto-frontend",
+  "version": "1.0.0",
+  "description": "K Keshav Auto Bajaj - Enterprise Dealership Website",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'Static HTML site - no build required'",
+    "test": "echo 'No tests configured'",
+    "dev": "npx http-server -p 3000",
+    "preview": "npx http-server -p 3000"
+  },
+  "keywords": [
+    "bajaj",
+    "auto",
+    "dealership"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  }
+}
